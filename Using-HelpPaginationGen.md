@@ -20,6 +20,9 @@ public HelpPaginationGen getPaginationGen() {
 }
 ```
 
+Note that you __need__ to call the `HelpPaginationGen#initializeList()` method before you may do anything else with that
+class.
+
 This will generate a `PaginationList` with the default settings. Note that the `plugin` argument refers to the plugin
 object itself, not the `PluginContainer`. If we want to get more custom, we can specify the title or the padding
 into the constructor:
@@ -56,3 +59,8 @@ that are used in the contents is provided through the `HelpPaginationGen#command
 you can iterate through for the command aliases and descriptions.
 
 ### Building and Sending
+
+Once the `HelpPaginationGen` class has been initialized and any custom settings (if desired) have been set, then you may
+build the `PaginationList.Builder` using the `HelpPaginationGen#generateList()` method. If you wish to send the list
+to a `MessageReceiver` instead of just building it, just use the `HelpPaginationGen#generateList(MessageReceiver)` method
+instead.
