@@ -1,5 +1,7 @@
 ## Using HelpPaginationGen
 
+NOTICE: Page is outdated and will be moved to XtraCore-Docs later on.
+
 HelpPaginationGen is designed to automate the generation of a help command list for your plugin. What this does, is it
 searches the classpath for classes annotated with `@RegisterCommand` and gathers information from them such as their
 aliases and their descriptions.
